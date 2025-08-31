@@ -1,0 +1,78 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# --- Virtual Environments ---
+.env
+.venv
+env/
+venv/
+ENV/
+*.venv
+
+# --- Logs & Debug ---
+*.log
+*.out
+*.err
+
+# --- Datasets ---
+/data/
+/datasets/
+/input/
+/outputs/
+/results/
+/*.csv
+/*.tsv
+/*.json
+/*.xml
+
+# --- Model Checkpoints ---
+/checkpoints/
+/models/
+/weights/
+/saved_models/
+/*.h5
+/*.hdf5
+/*.ckpt
+/*.pth
+/*.pt
+/*.onnx
+
+# --- Cache ---
+__pycache__/
+.pytest_cache/
+.cache/
+*.pickle
+*.pkl
+*.joblib
+*.npz
+*.npy
+
+# --- IDE & OS files ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Experiment Tracking ---
+/wandb/
+/mlruns/
+/tensorboard/
+/tb_logs/
+/lightning_logs/
+
+# --- Build ---
+build/
+dist/
